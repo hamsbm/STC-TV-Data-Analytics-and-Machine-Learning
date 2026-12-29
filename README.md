@@ -136,8 +136,4 @@ The project demonstrates how data science and artificial intelligence can suppor
 
 This project is based on STC Jawwy TV data science training exercises and sample notebooks, with adapted implementations and reorganized analysis for educational purposes.
 
-## Developer
 
-**Hams Bin Mahfouz**
-
-Data Science | Artificial Intelligence | Machine Learning
